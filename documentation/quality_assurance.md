@@ -1,10 +1,4 @@
-# Project 03 — Customer Survey Analyzer
-## Day 7 QA Report: Steps 1–3
 
-**Date:** 20 December 2026  
-**Workbook:** `Customer_Survey_Analyzer_Day7_QA_Step3.xlsx`
-
-**Scope:** Steps 1–3 checked. Day 7 Step 4 (business insights) and Step 5 (documentation/GitHub) remain pending and were not started.
 
 ## Step 1 — Data and KPI validation: PASS
 

@@ -1,5 +1,4 @@
-# Project 03 — Customer Survey Analyzer
-## Day 7, Step 4: Business Insights and Recommendations
+
 
 **Dataset:** 400 customer survey responses  
 **Period:** January–June 2026  
